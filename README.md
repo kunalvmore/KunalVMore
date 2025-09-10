@@ -1,4 +1,4 @@
-<h1 align='center'>👋 Hello, I'm Kunal More!</h1>
+<h1 align='center'>👋 Hello, I'm Kunal More</h1>
 
 <p align='center'>
 <a href="https://kunalmore.com"><img src="https://img.shields.io/badge/Portfolio-kunalmore.com-2ea44f?logo=google-chrome&logoColor=white"/></a>
